@@ -364,7 +364,8 @@
 }
 
 .quote-section .quote-lg {
-  max-width: 22ch;
+  max-width: min(34ch, calc(100% - 2 * var(--page-x)));
+  text-wrap: balance;
   margin-inline: auto;
   /* Slightly tighter leading for dense italic text */
   line-height: 1.1;
@@ -527,4 +528,15 @@
   }
   .stage-full.bali-image img { object-position: center; }
   .nameplate { max-width: calc(100% - 2 * var(--page-x)); }
+}
+
+@media (max-width: 767px) {
+  .stage-full[data-hero-video] { min-height: var(--mobile-hero-height, 60svh); }
+  .stage-full[data-hero-video] video {
+    height: var(--mobile-hero-height, 60svh);
+    object-position: var(--hero-focus, center);
+  }
+  .obras-grid { grid-template-columns: minmax(0, var(--frame-w)); }
+  .quote-section { padding-block: clamp(72px, 16vw, 112px); }
+  .quote-section .quote-lg { font-size: clamp(30px, 7.8vw, 54px); }
 }

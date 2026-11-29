@@ -311,3 +311,8 @@ table.archive-table tbody tr:hover {
   max-width: 20ch;
   color: var(--ink);
 }
+
+@media (max-width: 767px) {
+  .bio-intro-grid { grid-template-columns: minmax(0, 1fr); }
+  .bio-intro-left, .bio-intro-right { grid-column: 1; }
+}

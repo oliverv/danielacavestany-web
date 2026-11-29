@@ -4,3 +4,6 @@ dist/
 *.local
 # Duplicate asset directories (src/public/ is canonical)
 src/assets/
+
+.editor-data/
+__pycache__/

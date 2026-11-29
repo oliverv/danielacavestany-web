@@ -22,3 +22,7 @@ initHeroVideo();
 if (document.getElementById('contact-form')) {
   import('./contact.js');
 }
+
+if (import.meta.env.VITE_MOBILE_APP_PREVIEW === '1' && !location.pathname.startsWith('/vista')) {
+  import('./mobile-app.js');
+}

@@ -76,3 +76,6 @@ footer.site {
   .foot-right { align-items: flex-start; text-align: left; }
   .foot-link { min-height: 44px; display: inline-flex; align-items: center; }
 }
+.mobile-app { border: 0; background: transparent; padding: 0; cursor: pointer; font-family: inherit; }
+.mobile-app[hidden], .mobile-app-hint[hidden] { display: none; }
+.mobile-app-hint { max-width: 30ch; font-size: 13px; }

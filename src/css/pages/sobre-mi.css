@@ -253,3 +253,10 @@
   text-transform: uppercase;
   color: var(--piedra);
 }
+@media (min-width: 768px) and (max-width: 1023px) {
+  .credentials-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 767px) {
+  .credentials-grid, .workshop-phases { grid-template-columns: minmax(0, 1fr); }
+  .svc-panel-grid { grid-template-columns: 32px minmax(0, 1fr); column-gap: var(--sp-4); }
+}

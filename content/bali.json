@@ -1,0 +1,433 @@
+{
+  "id": "bali",
+  "title": {
+    "es": "Bali",
+    "en": "Bali"
+  },
+  "intro": {
+    "es": "No fotografío lo extraordinario, sino lo que podemos pasar por alto.\n\nEsta serie de fotos viene de mi vida en Bali, isla a la que me mudé con mis hijos unos años. Allí encontré silencio, espiritualidad y una vida más sencilla rodeada de naturaleza.\n\nMis fotos son de la naturaleza que me arropaba, de los paisajes que descubrí en el silencio y de los balineses que me hicieron sentir bienvenida.\n\nSu vida en los templos, los rituales, las sonrisas y la belleza de las ofrendas.\n\nFotografié las playas de arena negra, el mar que vio crecer a mis hijos surfeando entre las olas, los arrozales que nos acompañaban en nuestro hogar.\n\nEsta es mi mirada de Bali: lo que me mueve, lo que me inspira.\n\nBali · Tierra y ofrenda",
+    "en": "I don't photograph the extraordinary, but what we may overlook.\n\nThis series of photographs comes from my life in Bali, the island where I moved with my children for a few years. There I found silence, spirituality and a simpler life surrounded by nature.\n\nMy photographs are of the nature that embraced me, the landscapes I discovered in the silence, and the Balinese people who made me feel welcome.\n\nTheir life in the temples, the rituals, the smiles and the beauty of the offerings.\n\nI photographed the black-sand beaches, the sea that watched my children grow up surfing among the waves, and the rice fields that accompanied us at home.\n\nThis is my view of Bali: what moves me, what inspires me.\n\nBali · Land and offering"
+  },
+  "chapters": [
+    {
+      "id": "g-tierra",
+      "title": {
+        "es": "El lugar",
+        "en": "The place"
+      },
+      "photos": [
+        {
+          "id": "BALI-22",
+          "src": "/assets/bali/IMG_4461.jpg",
+          "title": "Nenúfares",
+          "place": "",
+          "alt": {
+            "es": "Nenúfares vistos desde arriba",
+            "en": "Water lilies seen from above"
+          },
+          "width": 1105,
+          "height": 1600
+        },
+        {
+          "id": "BALI-23",
+          "src": "/assets/bali/IMG_4462.jpg",
+          "title": "El camino al agua",
+          "place": "",
+          "alt": {
+            "es": "Escalera sobre el agua frente a la selva",
+            "en": "Ladder over water facing the jungle"
+          },
+          "width": 1237,
+          "height": 1600
+        },
+        {
+          "id": "BALI-24",
+          "src": "/assets/bali/IMG_4463.jpg",
+          "title": "La última luz",
+          "place": "",
+          "alt": {
+            "es": "Playa de noche",
+            "en": "Beach at night"
+          },
+          "width": 1105,
+          "height": 1600
+        },
+        {
+          "id": "BALI-25",
+          "src": "/assets/bali/IMG_4482.jpg",
+          "title": "El umbral",
+          "place": "",
+          "alt": {
+            "es": "Escalera de madera del templo",
+            "en": "Wooden temple staircase"
+          },
+          "width": 1125,
+          "height": 1600
+        },
+        {
+          "id": "BALI-26",
+          "src": "/assets/bali/IMG_4487.jpg",
+          "title": "La lluvia",
+          "place": "",
+          "alt": {
+            "es": "Gotas de lluvia sobre cristal con palmera",
+            "en": "Raindrops on glass with palm"
+          },
+          "width": 1126,
+          "height": 1600
+        },
+        {
+          "id": "BALI-27",
+          "src": "/assets/bali/IMG_4488.jpg",
+          "title": "En la selva",
+          "place": "",
+          "alt": {
+            "es": "Selva con plataneros",
+            "en": "Jungle with banana plants"
+          },
+          "width": 1126,
+          "height": 1600
+        },
+        {
+          "id": "BALI-28",
+          "src": "/assets/bali/IMG_4489.jpg",
+          "title": "El jardín secreto",
+          "place": "",
+          "alt": {
+            "es": "Helechos en la selva",
+            "en": "Ferns in the jungle"
+          },
+          "width": 1126,
+          "height": 1600
+        },
+        {
+          "id": "BALI-29",
+          "src": "/assets/bali/IMG_4491.jpg",
+          "title": "Entre dos palmeras",
+          "place": "",
+          "alt": {
+            "es": "Dos palmeras con hamaca en un prado abierto",
+            "en": "Two palms with a hammock"
+          },
+          "width": 1129,
+          "height": 1600
+        },
+        {
+          "id": "BALI-30",
+          "src": "/assets/bali/IMG_4493.jpg",
+          "title": "Donde acaba el río",
+          "place": "",
+          "alt": {
+            "es": "Desembocadura del río con bambú",
+            "en": "River mouth with bamboo"
+          },
+          "width": 1126,
+          "height": 1600
+        },
+        {
+          "id": "BALI-31",
+          "src": "/assets/bali/IMG_4495.jpg",
+          "title": "La orilla",
+          "place": "",
+          "alt": {
+            "es": "Orilla rocosa con el mar",
+            "en": "Rocky shore and sea"
+          },
+          "width": 1126,
+          "height": 1600
+        },
+        {
+          "id": "BALI-32",
+          "src": "/assets/bali/IMG_4500.jpg",
+          "title": "El otro lado",
+          "place": "",
+          "alt": {
+            "es": "Reflejo invertido de árboles en un charco con lluvia",
+            "en": "Trees reflected in a rain puddle"
+          },
+          "width": 1146,
+          "height": 1600
+        }
+      ],
+      "coverId": "BALI-22"
+    },
+    {
+      "id": "g-rito",
+      "title": {
+        "es": "Lo sagrado",
+        "en": "The sacred"
+      },
+      "photos": [
+        {
+          "id": "BALI-18",
+          "src": "/assets/bali/IMG_4464.jpg",
+          "title": "La guardiana",
+          "place": "",
+          "alt": {
+            "es": "Estatua de portadora de ofrendas",
+            "en": "Offering-bearer statue"
+          },
+          "width": 1105,
+          "height": 1600
+        },
+        {
+          "id": "BALI-19",
+          "src": "/assets/bali/IMG_4480.jpg",
+          "title": "La ofrenda",
+          "place": "",
+          "alt": {
+            "es": "Altar en la playa con sombrilla ceremonial",
+            "en": "Beach shrine with ceremonial umbrella"
+          },
+          "width": 1125,
+          "height": 1600
+        },
+        {
+          "id": "BALI-20",
+          "src": "/assets/bali/IMG_4483.jpg",
+          "title": "El regreso",
+          "place": "",
+          "alt": {
+            "es": "Familia bajando las escaleras del templo",
+            "en": "Family descending the temple steps"
+          },
+          "width": 1125,
+          "height": 1600
+        },
+        {
+          "id": "BALI-21",
+          "src": "/assets/bali/IMG_4494.jpg",
+          "title": "Lo eterno",
+          "place": "",
+          "alt": {
+            "es": "Buda cubierto de hojas",
+            "en": "Buddha covered in leaves"
+          },
+          "width": 1126,
+          "height": 1600
+        }
+      ],
+      "coverId": "BALI-18"
+    },
+    {
+      "id": "g-retratos",
+      "title": {
+        "es": "Las miradas",
+        "en": "The gazes"
+      },
+      "photos": [
+        {
+          "id": "BALI-01",
+          "src": "/assets/bali/IMG_4459.jpg",
+          "title": "Raíces",
+          "place": "",
+          "alt": {
+            "es": "Mujer mayor con niño en brazos, Bali",
+            "en": "Elderly woman holding a small child, Bali"
+          },
+          "width": 1105,
+          "height": 1600
+        },
+        {
+          "id": "BALI-02",
+          "src": "/assets/bali/IMG_4465.jpg",
+          "title": "Instantes",
+          "place": "",
+          "alt": {
+            "es": "Niña sonriendo con el pelo mojado",
+            "en": "Girl smiling with wet hair"
+          },
+          "width": 1129,
+          "height": 1600
+        },
+        {
+          "id": "BALI-03",
+          "src": "/assets/bali/IMG_4466.jpg",
+          "title": "La niña",
+          "place": "",
+          "alt": {
+            "es": "Niña pequeña mirando a cámara",
+            "en": "Small girl looking at the camera"
+          },
+          "width": 1126,
+          "height": 1600
+        },
+        {
+          "id": "BALI-04",
+          "src": "/assets/bali/IMG_4467.jpg",
+          "title": "En el mar",
+          "place": "",
+          "alt": {
+            "es": "Joven pescador mostrando su captura",
+            "en": "Young fisherman showing his catch"
+          },
+          "width": 1116,
+          "height": 1600
+        },
+        {
+          "id": "BALI-05",
+          "src": "/assets/bali/IMG_4468.jpg",
+          "title": "Raíces",
+          "place": "",
+          "alt": {
+            "es": "Niña con su madre sonriendo",
+            "en": "Girl with her smiling mother"
+          },
+          "width": 1125,
+          "height": 1600
+        },
+        {
+          "id": "BALI-06",
+          "src": "/assets/bali/IMG_4469.jpg",
+          "title": "Una vida",
+          "place": "",
+          "alt": {
+            "es": "Hombre mayor con pañuelo batik mirando a cámara",
+            "en": "Elderly man in batik headcloth"
+          },
+          "width": 1119,
+          "height": 1600
+        },
+        {
+          "id": "BALI-07",
+          "src": "/assets/bali/IMG_4470.jpg",
+          "title": "El reencuentro",
+          "place": "",
+          "alt": {
+            "es": "Primer plano de ojos con udeng",
+            "en": "Close-up of eyes under an udeng"
+          },
+          "width": 1125,
+          "height": 1600
+        },
+        {
+          "id": "BALI-08",
+          "src": "/assets/bali/IMG_4471.jpg",
+          "title": "Nyoman",
+          "place": "",
+          "alt": {
+            "es": "Hombre sonriendo con la mano en la mejilla",
+            "en": "Man smiling with hand on cheek"
+          },
+          "width": 1116,
+          "height": 1600
+        },
+        {
+          "id": "BALI-09",
+          "src": "/assets/bali/IMG_4473.jpg",
+          "title": "Gede",
+          "place": "",
+          "alt": {
+            "es": "Joven sonriendo",
+            "en": "Smiling young man"
+          },
+          "width": 1116,
+          "height": 1600
+        },
+        {
+          "id": "BALI-10",
+          "src": "/assets/bali/IMG_4474.jpg",
+          "title": "Ketut",
+          "place": "",
+          "alt": {
+            "es": "Hombre en plegaria con anillos",
+            "en": "Man in prayer wearing rings"
+          },
+          "width": 1116,
+          "height": 1600
+        },
+        {
+          "id": "BALI-11",
+          "src": "/assets/bali/IMG_4475.jpg",
+          "title": "Putu",
+          "place": "",
+          "alt": {
+            "es": "Hombre con udeng blanco sonriendo",
+            "en": "Man in white udeng smiling"
+          },
+          "width": 1121,
+          "height": 1600
+        },
+        {
+          "id": "BALI-12",
+          "src": "/assets/bali/IMG_4476.jpg",
+          "title": "Wayan",
+          "place": "",
+          "alt": {
+            "es": "Hombre con udeng en oración",
+            "en": "Man in udeng at prayer"
+          },
+          "width": 1121,
+          "height": 1600
+        },
+        {
+          "id": "BALI-13",
+          "src": "/assets/bali/IMG_4477.jpg",
+          "title": "Komang",
+          "place": "",
+          "alt": {
+            "es": "Niño mirando a cámara",
+            "en": "Boy looking at the camera"
+          },
+          "width": 1121,
+          "height": 1600
+        },
+        {
+          "id": "BALI-14",
+          "src": "/assets/bali/IMG_4479.jpg",
+          "title": "Kadek",
+          "place": "",
+          "alt": {
+            "es": "Niño riendo en la playa",
+            "en": "Boy laughing on the beach"
+          },
+          "width": 1121,
+          "height": 1600
+        },
+        {
+          "id": "BALI-15",
+          "src": "/assets/bali/IMG_4481.jpg",
+          "title": "Ni Luh",
+          "place": "",
+          "alt": {
+            "es": "Niña en primer plano",
+            "en": "Girl in close-up"
+          },
+          "width": 1125,
+          "height": 1600
+        },
+        {
+          "id": "BALI-16",
+          "src": "/assets/bali/IMG_4484.jpg",
+          "title": "Made",
+          "place": "",
+          "alt": {
+            "es": "Hombre con udeng batik",
+            "en": "Man in batik udeng"
+          },
+          "width": 1125,
+          "height": 1600
+        },
+        {
+          "id": "BALI-17",
+          "src": "/assets/bali/IMG_4490.jpg",
+          "title": "En calma",
+          "place": "",
+          "alt": {
+            "es": "Hombre orando con los ojos cerrados",
+            "en": "Man praying with eyes closed"
+          },
+          "width": 1126,
+          "height": 1600
+        }
+      ],
+      "coverId": "BALI-06"
+    }
+  ],
+  "featured": [
+    "BALI-29",
+    "BALI-06",
+    "BALI-22",
+    "BALI-28"
+  ]
+}

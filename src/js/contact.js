@@ -48,11 +48,13 @@ if (form) {
       const err = document.getElementById(`err-${id}`);
       el.removeAttribute('aria-invalid');
       if (err) err.textContent = '';
-      if (!el.value.trim()) {
+      if (!el.value.trim() || el.validity.typeMismatch) {
         el.setAttribute('aria-invalid', 'true');
         const label = form.querySelector(`label[for="${id}"]`);
         const name  = label ? label.textContent : id;
-        const msg   = t.required(name);
+        const msg = el.validity.typeMismatch
+          ? (isEn ? 'Enter a valid email address.' : 'Introduce un correo electrónico válido.')
+          : t.required(name);
         if (err) err.textContent = msg;
         errors.push(msg);
       }
