@@ -1,3 +1,4 @@
+import { renderSeries } from './content/render.mjs';
 import { defineConfig } from 'vite';
 import { resolve } from 'path';
 import { readFileSync, existsSync } from 'fs';
@@ -66,6 +67,15 @@ function htmlPartials() {
           return partial;
         });
 
+        if (html.includes('<!--series-catalogue-->')) {
+          const series = JSON.parse(readFileSync(resolve(__dirname, 'content/bali.json'), 'utf8'));
+          const lang = meta.page.endsWith('-en.html') ? 'en' : 'es';
+          const content = renderSeries(series, lang);
+          html = html.replace('<!--series-catalogue-->', '<div id="series-catalogue">' + content + '</div><!--series-end-->');
+        }
+        if (process.env.VITE_MOBILE_APP_PREVIEW === '1') {
+          html = html.replace('</head>', '<link rel="manifest" href="/mobile-app.webmanifest"><link rel="apple-touch-icon" href="/app-icon-192.png"></head>');
+        }
         return html;
       }
     }
@@ -87,6 +97,7 @@ const input = Object.fromEntries(
 
 export default defineConfig({
   root: 'src',
+  appType: 'mpa',
   base: '/',
   publicDir: resolve(__dirname, 'src/public'),
 

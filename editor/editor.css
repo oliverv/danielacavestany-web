@@ -1,0 +1,17 @@
+:root{font:15px/1.5 Arial,sans-serif;color:#282720;background:#f7f5ef;--line:#cecac0;--ink:#30352b}
+*{box-sizing:border-box}body{margin:0}header,main{width:min(1120px,90%);margin:auto}
+header,.heading,.actions,.options{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding:20px 0}.brand,h1,h2,h3{font-family:Georgia,serif;font-weight:400}
+.brand{font-size:24px;color:inherit;text-decoration:none}header span,label,.label,summary{font-size:13px}.heading{margin:32px 0 18px}
+h1{font-size:clamp(40px,7vw,74px);line-height:1;margin:0}h2{font-size:32px;margin:0}h3{font-size:24px;margin:0 0 12px}
+button,select,input,textarea{font:inherit;color:inherit}button,select{background:transparent;border:1px solid var(--line);padding:9px 15px;cursor:pointer}
+button:hover,button:focus-visible{border-color:var(--ink)}button:disabled{opacity:.45;cursor:default}
+#save,#create,[aria-pressed=true]{background:var(--ink);color:#fff}.actions{justify-content:flex-end;margin:15px 0 24px}
+#status{margin-right:auto;font-size:14px}nav,.tabs{display:flex;gap:8px;overflow:auto;padding:4px 0}
+section{padding:20px 0;border-top:1px solid var(--line)}label{display:grid;gap:5px}input,textarea{background:#fffdf7;border:1px solid var(--line);border-radius:0;padding:10px;width:100%}
+textarea{min-height:85px;resize:vertical}.fields,.grid{display:grid;gap:16px}.fields{grid-template-columns:minmax(150px,1fr) 2fr}details{margin-top:14px}summary{cursor:pointer}
+.grid,#images{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:22px;margin:20px 0}
+.card{display:grid;gap:8px;align-content:start}.card img,#images img{width:100%;aspect-ratio:4/5;object-fit:cover;background:#ebe8df}.card small{color:#57584e}
+.options{justify-content:flex-start}.options button{font-size:13px;padding:5px 9px}
+.guide{padding:18px 0 48px;border-top:1px solid var(--line)}dialog{width:min(850px,92%);border:0;background:#f7f5ef}dialog::backdrop{background:#2229}#images{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}#images button{padding:4px;font-size:12px}#images img{display:block}#library .heading{margin-top:0}
+@media(max-width:650px){.fields{grid-template-columns:1fr}.actions{justify-content:flex-start}#status{flex-basis:100%}}

@@ -8,7 +8,7 @@ const IS_EN = document.documentElement.lang === 'en';
 
 // ─── Group filter (portfolio page) ───────────────────────────
 const bar    = document.getElementById('filterbar');
-const groups = ['g-retratos', 'g-rito', 'g-tierra'];
+const groups = [...(bar?.querySelectorAll('[data-filter]') || [])].map(button => button.dataset.filter).filter(id => id !== 'all');
 let   plates = [...document.querySelectorAll('main .plate')];
 
 if (bar) {
@@ -19,6 +19,10 @@ if (bar) {
       btns.forEach(x => x.classList.remove('on'));
       btn.classList.add('on');
       const f = btn.dataset.filter;
+      const url = new URL(location.href);
+      url.hash = f === 'all' ? '' : f;
+      history.replaceState(null, '', url);
+      document.querySelectorAll('.langswitch a').forEach(link => { link.hash = url.hash; });
       groups.forEach(g => {
         const sec = document.getElementById(g);
         if (!sec) return;
@@ -37,7 +41,6 @@ if (bar) {
       const button = btns.find(btn => btn.dataset.filter === id);
       if (!button) return;
       event.preventDefault();
-      history.replaceState(null, '', card.hash);
       button.click();
       bar.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
@@ -164,6 +167,8 @@ function close() {
 const step = d => openAt(current, idx + d);
 
 document.querySelectorAll('main .plate').forEach(fig => {
+  fig.setAttribute('role', 'button');
+  fig.tabIndex = 0;
   fig.addEventListener('click', () => {
     const list = visiblePlates();
     openAt(list, list.indexOf(fig));
