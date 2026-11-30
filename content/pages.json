@@ -1,5 +1,5 @@
 {
-  "_rev": 2,
+  "_rev": 3,
   "home": {
     "es": {
       "heroTagline": "Fotografiando la vida · Diseñando interiores",
@@ -68,17 +68,17 @@
     },
     "en": {
       "role": "Photographer · Interior designer",
-      "introOne": "Graduated in Art Direction and Photography from the London College for the Applied Arts and trained in photography at GrisArt. She began her career in art direction and graphic design, collaborating with various agencies and creative studios.",
-      "introTwo": "For twenty years she worked as a decoration stylist, developing a special sensitivity to spaces, materials, light and small details. That experience is now part of her work as an interior designer.",
-      "introThree": "Her artistic vision brings together photography and interior design, two disciplines that share a search for beauty, balance and authenticity. Through photography she explores the relationship between light, emotion and memory, creating poetic and timeless images.",
+      "introOne": "After studying Art Direction and Photography at the London College for the Applied Arts—and refining my eye at GrisArt—I began my career in graphic design, collaborating with creative studios and agencies.",
+      "introTwo": "Over the next twenty years, working as an interior stylist taught me to read a room through its textures, proportions, and shifting light. Today, that quiet sensitivity shapes everything I do as an interior designer.",
+      "introThree": "For me, interiors and photography belong to the same conversation. Both are a search for balance, honesty, and permanence—a way of capturing how light, emotion, and memory inhabit a space.",
       "biographyLabel": "Biography",
       "biographyTitle": "My",
       "biographyAccent": "story",
-      "storyOne": "My story is deeply tied to the journey back and forth between East and West. I was born in Barcelona, into a bourgeois family. My great-great-uncle was the architect Enrique Sagnier, and that connection to the city was very present in my family. But from childhood I felt I belonged to Asia, where my mother was born, in the Philippines, and where my mixed roots originated.",
-      "storyTwo": "I remember the smell of Asia as I stepped off the plane for the first time, that mixture of humidity and heat that still makes me feel at home. There I discovered another way of living, seeing and feeling; a freedom that would stay with me throughout my life.",
-      "storyThree": "For twenty years I worked as a decoration stylist, a profession that allowed me to develop my sensitivity to spaces, light, materials and small details. Photography has always been part of that way of observing and understanding beauty.",
-      "storyFour": "Many years later, I took my children to live in Bali. I wanted them to discover that other world, to grow up between two cultures, as if I could give them the same feeling of belonging that I had discovered as a child.",
-      "storyFive": "It was my mother who introduced me to Formentera during my childhood, without imagining that many years later I would build a house there where I would raise my children close to nature. That is how Casa Daniela Formentera was born, a very personal project in which I have been able to express my understanding of spaces and life. All those experiences have shaped the way I see, feel and find beauty in the simple. That sensitivity remains present today in both my photography and my interior design projects.",
+      "storyOne": "My story is shaped by a constant movement between East and West. Born in Barcelona—with a family lineage tied to the city through my great-great-uncle, the architect Enric Sagnier—I grew up surrounded by European architecture. Yet from childhood, I felt an undeniable pull toward Asia, where my mother was born in the Philippines and where my mixed roots began.",
+      "storyTwo": "I still remember stepping off the plane in Asia for the first time: that unmistakable scent of heat and humidity that immediately felt like home. It introduced me to a quieter, freer way of living and seeing—a sensibility that has stayed with me ever since.",
+      "storyThree": "After studying Art Direction and Photography at the London College for the Applied Arts and refining my eye at GrisArt, I began my career in graphic design before spending twenty years as an interior stylist. Those two decades taught me to read a room through its textures, proportions, and shifting light—a foundation that now guides my work as an interior designer.",
+      "storyFour": "Later in life, I moved to Bali with my children, hoping to give them that same sense of dual belonging and openness to the world. And in Formentera—an island my mother first introduced me to when I was young—I eventually built a home to raise them close to nature. That house became Casa Daniela Formentera, a deeply personal project where my philosophy of space and slow living took physical form.",
+      "storyFive": "Every place I have lived has shaped how I observe the world. Today, interiors and photography are two sides of the same practice for me: a quiet search for balance, honesty, and the beauty found in simple, lived-in things.",
       "manifestoLabel": "What makes me different",
       "manifestoText": "My images seek to be a refuge of beauty, calm and authenticity.",
       "trainingLabel": "Training",
@@ -87,7 +87,7 @@
       "baseLabel": "Based in",
       "baseValue": "Bali / Formentera",
       "languagesLabel": "Languages",
-      "languagesValue": "ES / EN"
+      "languagesValue": "ES / CAT / EN"
     }
   }
 }
