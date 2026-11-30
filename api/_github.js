@@ -29,6 +29,19 @@ export async function fetchJson(path) {
   return res.json(); // { content (base64), sha, ... }
 }
 
+export function decodeBase64(value) {
+  const binary = atob(value.replace(/\s/g, ''));
+  const bytes = Uint8Array.from(binary, character => character.charCodeAt(0));
+  return new TextDecoder().decode(bytes);
+}
+
+export function encodeBase64(value) {
+  const bytes = new TextEncoder().encode(value);
+  let binary = '';
+  for (const byte of bytes) binary += String.fromCharCode(byte);
+  return btoa(binary);
+}
+
 /** Commit a file (create or update). Pass sha=null for new files. */
 export async function commitFile(path, contentBase64, sha, message) {
   const body = {

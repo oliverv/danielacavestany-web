@@ -16,6 +16,7 @@ const __dirname = import.meta.dirname;
  * This removes the need for an external templating dependency.
  */
 function htmlPartials() {
+  const pageContent = JSON.parse(readFileSync(resolve(__dirname, 'content/pages.json'), 'utf8'));
   return {
     name: 'html-partials',
     transformIndexHtml: {
@@ -29,6 +30,19 @@ function htmlPartials() {
           const matches = [...attrs.matchAll(/(\w+)="([^"]*)"/g)];
           matches.forEach(([, k, v]) => { meta[k] = v; });
           return '';
+        });
+
+        // Replace editor-managed, text-only content. Values are escaped so
+        // content editors can never inject markup or scripts into the site.
+        html = html.replace(/\{\{content:([\w.]+)\}\}/g, (_, key) => {
+          const value = key.split('.').reduce((node, part) => node?.[part], pageContent);
+          if (typeof value !== 'string') {
+            console.warn(`[page-content] Missing value: ${key}`);
+            return '';
+          }
+          return value.replace(/[&<>"']/g, char => ({
+            '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+          })[char]);
         });
 
         // 2. Resolve <!--#include file="..." --> to file contents
@@ -96,16 +110,18 @@ const input = Object.fromEntries(
 );
 
 /** copyEditor — copies editor/ static files into dist/editor/ after build. */
-function copyEditor() {
+function copyAdminTools() {
   return {
     name: 'copy-editor',
     closeBundle() {
-      const src = resolve(__dirname, 'editor');
-      const dest = resolve(__dirname, 'dist/editor');
-      mkdirSync(dest, { recursive: true });
-      for (const f of readdirSync(src)) {
-        if (['.py', '.mjs', '.md'].some(ext => f.endsWith(ext))) continue;
-        copyFileSync(resolve(src, f), resolve(dest, f));
+      for (const directory of ['editor', 'content-editor', 'admin']) {
+        const src = resolve(__dirname, directory);
+        const dest = resolve(__dirname, 'dist', directory);
+        mkdirSync(dest, { recursive: true });
+        for (const f of readdirSync(src)) {
+          if (['.py', '.mjs', '.md'].some(ext => f.endsWith(ext))) continue;
+          copyFileSync(resolve(src, f), resolve(dest, f));
+        }
       }
     }
   };
@@ -119,7 +135,7 @@ export default defineConfig({
 
   plugins: [
     htmlPartials(),
-    copyEditor(),
+    copyAdminTools(),
   ],
 
   css: {

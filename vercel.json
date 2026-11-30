@@ -7,6 +7,13 @@
     { "source": "/api/:path*", "destination": "/api/:path*" },
     { "source": "/editor", "destination": "/editor/index.html" },
     { "source": "/editor/", "destination": "/editor/index.html" },
-    { "source": "/editor/:file", "destination": "/editor/:file" }
+    { "source": "/editor/:file", "destination": "/editor/:file" },
+    { "source": "/content-editor", "destination": "/content-editor/index.html" },
+    { "source": "/content-editor/", "destination": "/content-editor/index.html" },
+    { "source": "/content-editor/:file", "destination": "/content-editor/:file" },
+    { "source": "/admin", "destination": "/admin/index.html" },
+    { "source": "/admin/", "destination": "/admin/index.html" },
+    { "source": "/admin/login", "destination": "/admin/login.html" },
+    { "source": "/admin/:file", "destination": "/admin/:file" }
   ]
 }

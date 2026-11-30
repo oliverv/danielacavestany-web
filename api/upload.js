@@ -7,14 +7,15 @@
  * ?w=<width>&h=<height> since Edge runtime has no image processing libs.
  */
 import { commitFile } from './_github.js';
+import { requireAuth } from './_auth.js';
 
 export const config = { runtime: 'edge' };
 
 export default async function handler(req) {
   if (req.method !== 'POST') return new Response('Method Not Allowed', { status: 405 });
 
-  const auth = req.headers.get('x-editor-auth');
-  if (auth !== '1234') return new Response('Unauthorized', { status: 401 });
+  const denied = await requireAuth(req);
+  if (denied) return denied;
 
   const url = new URL(req.url);
   const w = parseInt(url.searchParams.get('w') ?? '0', 10);

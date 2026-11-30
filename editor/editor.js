@@ -63,9 +63,9 @@ function openLibrary(id=null) {
   $('library').showModal();
 }
 
-/** All API calls go through here — adds auth header. */
+/** All API calls use the signed HttpOnly admin session cookie. */
 async function api(url, body, type) {
-  const headers = { 'x-editor-auth': '1234' };
+  const headers = {};
   let fetchBody = body;
   if (type === 'application/json') {
     headers['Content-Type'] = 'application/json';
@@ -160,7 +160,7 @@ window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.return
 
 // Boot — fetch catalogue with auth header
 try {
-  const r = await fetch('/api/catalogue', { headers: { 'x-editor-auth': '1234' } });
+  const r = await fetch('/api/catalogue');
   if (!r.ok) throw new Error('Auth failed');
   catalogue = await r.json();
   selectSeries(catalogue.series[0]);
