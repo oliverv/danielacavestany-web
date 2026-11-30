@@ -1,7 +1,7 @@
 import { renderSeries } from './content/render.mjs';
 import { defineConfig } from 'vite';
 import { resolve } from 'path';
-import { readFileSync, existsSync } from 'fs';
+import { readFileSync, existsSync, mkdirSync, copyFileSync, readdirSync } from 'fs';
 
 const __dirname = import.meta.dirname;
 
@@ -95,6 +95,22 @@ const input = Object.fromEntries(
   pages.map(p => [p, resolve(__dirname, `src/${p}.html`)])
 );
 
+/** copyEditor — copies editor/ static files into dist/editor/ after build. */
+function copyEditor() {
+  return {
+    name: 'copy-editor',
+    closeBundle() {
+      const src = resolve(__dirname, 'editor');
+      const dest = resolve(__dirname, 'dist/editor');
+      mkdirSync(dest, { recursive: true });
+      for (const f of readdirSync(src)) {
+        if (['.py', '.mjs', '.md'].some(ext => f.endsWith(ext))) continue;
+        copyFileSync(resolve(src, f), resolve(dest, f));
+      }
+    }
+  };
+}
+
 export default defineConfig({
   root: 'src',
   appType: 'mpa',
@@ -103,6 +119,7 @@ export default defineConfig({
 
   plugins: [
     htmlPartials(),
+    copyEditor(),
   ],
 
   css: {

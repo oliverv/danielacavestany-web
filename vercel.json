@@ -2,5 +2,11 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "installCommand": "npm install",
-  "framework": null
+  "framework": null,
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "/api/:path*" },
+    { "source": "/editor", "destination": "/editor/index.html" },
+    { "source": "/editor/", "destination": "/editor/index.html" },
+    { "source": "/editor/:file", "destination": "/editor/:file" }
+  ]
 }

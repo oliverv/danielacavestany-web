@@ -12,7 +12,7 @@ function field(label, key, value, multi=false) {
 }
 function selectSeries(s) {
   if (dirty && !confirm('¿Descartar los cambios sin guardar?')) return false;
-  series = structuredClone(s); chapterIndex=0; dirty=false; status(series.revision ? 'Borrador guardado en este equipo' : 'Nuevo borrador'); render(); return true;
+  series = structuredClone(s); chapterIndex=0; dirty=false; status(series.revision ? 'Guardado en GitHub' : 'Nuevo borrador'); render(); return true;
 }
 function renderNav() {
   const list = catalogue.series.slice();
@@ -62,24 +62,54 @@ function openLibrary(id=null) {
   $('images').innerHTML=catalogue.media.map((m,i)=>'<button data-media="'+i+'"><img loading="lazy" src="'+esc(m.src)+'" alt="">'+esc(mediaTitle(m.src))+'</button>').join('')+'<button data-action="upload">Subir foto</button>';
   $('library').showModal();
 }
-async function request(url, body, type) {
-  const r=await fetch(url,{method:'POST',headers:{'Content-Type':type},body});
-  const data=await r.json(); if(!r.ok) throw Error(data.error || 'No se pudo guardar.');return data;
+
+/** All API calls go through here — adds auth header. */
+async function api(url, body, type) {
+  const headers = { 'x-editor-auth': '1234' };
+  let fetchBody = body;
+  if (type === 'application/json') {
+    headers['Content-Type'] = 'application/json';
+    fetchBody = typeof body === 'string' ? body : JSON.stringify(body);
+  }
+  // For binary uploads type is passed as content-type directly
+  if (body instanceof File || body instanceof Blob) {
+    headers['Content-Type'] = type;
+    fetchBody = body;
+  }
+  const r = await fetch(url, { method: 'POST', headers, body: fetchBody });
+  const data = await r.json();
+  if (!r.ok) throw Error(data.error || 'Error del servidor.');
+  return data;
 }
+
+/** Read image dimensions from a File before uploading. */
+function imageDimensions(file) {
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    const url = URL.createObjectURL(file);
+    img.onload = () => { URL.revokeObjectURL(url); resolve({ w: img.naturalWidth, h: img.naturalHeight }); };
+    img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('No se pudo leer la imagen.')); };
+    img.src = url;
+  });
+}
+
 async function save() {
   const invalid = !series.title.es.trim() || series.chapters.some(c=>!c.title.es.trim() || c.photos.some(p=>!p.title.trim()));
   if(invalid) throw Error('Completa el título de la serie, los tres capítulos y cada fotografía.');
-  // Snapshot the draft and leave any edits made during the request pending.
-  const draft=structuredClone(series);
-  const data=await request('/api/save',JSON.stringify(draft),'application/json');
-  const i=catalogue.series.findIndex(s=>s.id===draft.id);
-  const saved={...draft,revision:data.revision};
+  const draft = structuredClone(series);
+  status('Guardando en GitHub…');
+  const data = await api('/api/save', JSON.stringify(draft), 'application/json');
+  const i = catalogue.series.findIndex(s=>s.id===draft.id);
+  const saved = {...draft, revision: data.revision};
   if(i<0) catalogue.series.push(saved); else catalogue.series[i]=saved;
   if(series.id===draft.id){
-    dirty=JSON.stringify(series)!==JSON.stringify(draft);series.revision=data.revision;
-    status(dirty?'Cambios pendientes de guardar':'Borrador guardado en este equipo');renderNav();
+    dirty = JSON.stringify(series) !== JSON.stringify(draft);
+    series.revision = data.revision;
+    status(dirty ? 'Cambios pendientes de guardar' : '✓ Guardado en GitHub — Vercel desplegará en ~1 min');
+    renderNav();
   }
 }
+
 document.addEventListener('change',async e=>{
   const el=e.target;
   if(el.matches('[data-move]') && el.value!==''){
@@ -89,11 +119,17 @@ document.addEventListener('change',async e=>{
   if(el.id==='upload' && el.files.length) {
     const file=el.files[0];
     try {
-      const media=await request('/api/upload',file,file.type);catalogue.media.push(media);
-      addMedia(media,file.name.replace(/\.[^.]+$/,''));
+      status('Subiendo imagen…');
+      const { w, h } = await imageDimensions(file);
+      const safe = file.name.replace(/[^a-zA-Z0-9_.-]/g, '_');
+      const media = await api(`/api/upload?w=${w}&h=${h}&name=${encodeURIComponent(safe)}`, file, file.type);
+      catalogue.media.push(media);
+      addMedia(media, file.name.replace(/\.[^.]+$/, ''));
+      status('Imagen subida');
     } catch(error) { status(error.message); }
   }
 });
+
 document.addEventListener('click',async e=>{
   const b=e.target.closest('button');if(!b) return;
   const {action,chapter,media,restore}=b.dataset;
@@ -107,10 +143,9 @@ document.addEventListener('click',async e=>{
     else if(chapter!==undefined){chapterIndex=Number(chapter);renderChapters();}
     else if(b.id==='save' || b.id==='preview'){
       b.disabled=true;
-      const preview=b.id==='preview' ? window.open('about:blank','_blank') : null;
-      try {await save();if(preview){preview.opener=null;preview.location='/vista?serie='+encodeURIComponent(series.id);}}
-      catch(error){preview?.close();throw error;}
-      finally{b.disabled=false;}
+      try { await save(); if(b.id==='preview') window.open('/portfolio.html','_blank'); }
+      catch(error){ throw error; }
+      finally{ b.disabled=false; }
     } else if(b.id==='dismiss') $('library').close();
     else if(action==='library' || action==='replace') openLibrary(id || null);
     else if(media!==undefined){const item=catalogue.media[Number(media)];$('library').close();addMedia(item,mediaTitle(item.src));}
@@ -120,7 +155,15 @@ document.addEventListener('click',async e=>{
     else if(restore!==undefined){const entry=series.removed.splice(Number(restore),1)[0];series.chapters.find(c=>c.id===entry.chapter).photos.splice(entry.index,0,entry.photo);changed();renderChapters();}
   } catch(error) {status(error.message);}
 });
+
 window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
+
+// Boot — fetch catalogue with auth header
 try {
-  catalogue=await (await fetch('/api/catalogue')).json();selectSeries(catalogue.series[0]);
-} catch {status('No se pudo abrir el catálogo. Recarga la página.');}
+  const r = await fetch('/api/catalogue', { headers: { 'x-editor-auth': '1234' } });
+  if (!r.ok) throw new Error('Auth failed');
+  catalogue = await r.json();
+  selectSeries(catalogue.series[0]);
+} catch {
+  status('No se pudo abrir el catálogo. Verifica que GITHUB_TOKEN esté configurado en Vercel.');
+}
