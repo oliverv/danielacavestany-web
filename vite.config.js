@@ -123,6 +123,9 @@ function copyAdminTools() {
           copyFileSync(resolve(src, f), resolve(dest, f));
         }
       }
+      for (const [directory, name] of [['editor', 'series'], ['content-editor', 'textos']]) {
+        copyFileSync(resolve(__dirname, directory, 'index.html'), resolve(__dirname, 'dist/admin', name + '.html'));
+      }
     }
   };
 }

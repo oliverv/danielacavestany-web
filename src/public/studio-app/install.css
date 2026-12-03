@@ -1,0 +1,5 @@
+.studio-install{width:min(1120px,calc(100% - 44px));margin:0 auto;text-align:right}
+.studio-install button{font:500 13px/1.4 system-ui,sans-serif;color:#3a3029;background:transparent;border:0;border-bottom:1px solid #9a9d91;min-height:44px;padding:8px 0;cursor:pointer;letter-spacing:normal;text-transform:none}
+.studio-install p{font:14px/1.5 system-ui,sans-serif;margin:8px 0 16px auto;max-width:48ch;color:#554e46}
+.studio-install[hidden],.studio-install p[hidden]{display:none}
+@media(display-mode:standalone){.studio-install{display:none}}

@@ -16,8 +16,15 @@ async function authenticated(request) {
 
 export default async function middleware(request) {
   const url = new URL(request.url);
-  if (url.pathname === '/admin/login' || url.pathname === '/admin/login.html' || url.pathname.startsWith('/admin/admin.css') || url.pathname.startsWith('/admin/login.js')) return;
-  if (await authenticated(request)) return;
+  if (url.pathname === '/admin/studio-sw.js' || url.pathname === '/admin/login' || url.pathname === '/admin/login.html' || url.pathname.startsWith('/admin/admin.css') || url.pathname.startsWith('/admin/login.js')) return;
+  if (await authenticated(request)) {
+    const editor = url.pathname.match(/^\/(content-editor|editor)(?:\/index\.html|\/)?$/);
+    if (editor) {
+      url.pathname = editor[1] === 'editor' ? '/admin/series.html' : '/admin/textos.html';
+      return Response.redirect(url, 307);
+    }
+    return;
+  }
   return Response.redirect(new URL('/admin/login.html', request.url), 307);
 }
 
