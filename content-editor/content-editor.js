@@ -5,7 +5,10 @@ const schemas = {
     ['Portada', [['heroTagline','Línea de presentación'],['heroCue','Enlace sobre el vídeo'],['eyebrow','Categoría'],['headlineOne','Titular · línea 1'],['headlineTwo','Titular · línea 2']]],
     ['Introducción', [['introOne','Texto breve',true],['introTwo','Presentación personal',true],['portfolioCta','Enlace a la serie']]],
     ['Obra seleccionada', [['seriesTitle','Título de serie'],['seriesAccent','Palabra en cursiva'],['selectedWork','Etiqueta'],['workCta','Enlace a la obra']]],
-    ['Historia y contacto', [['quote','Cita',true],['storyCta','Enlace a la historia'],['thresholdTitle','Título de imagen'],['contactLabel','Etiqueta contacto'],['contactCta','Llamada a contacto'],['contactMeta','Información de respuesta']]]
+    ['Historia y contacto', [['quote','Cita',true],['storyCta','Enlace a la historia'],['thresholdTitle','Título de imagen'],['contactLabel','Etiqueta contacto'],['contactCta','Llamada a contacto'],['contactMeta','Información de contacto']]]
+  ],
+  contact: [
+    ['Contacto', [['heading','Encabezado'],['privateSales','Adquisición y proyectos',true],['collaborations','Colaboraciones',true],['invitation','Invitación a escribir',true]]]
   ],
   about: [
     ['Presentación', [['role','Profesión'],['introOne','Párrafo 1',true],['introTwo','Párrafo 2',true],['introThree','Párrafo 3',true]]],
@@ -13,7 +16,7 @@ const schemas = {
     ['Manifiesto y datos', [['manifestoLabel','Etiqueta del manifiesto'],['manifestoText','Manifiesto',true],['trainingLabel','Etiqueta formación'],['trainingOne','Formación · línea 1'],['trainingTwo','Formación · línea 2'],['baseLabel','Etiqueta base'],['baseValue','Base'],['languagesLabel','Etiqueta idiomas'],['languagesValue','Idiomas']]]
   ]
 };
-let content, page = 'home', language = 'es', dirty = false;
+let content, page = location.hash === '#contact' ? 'contact' : 'home', language = 'es', dirty = false;
 function status(message) { $('status').textContent = message; }
 function render() {
   const values = content[page][language];
@@ -21,7 +24,7 @@ function render() {
   document.querySelectorAll('[data-page]').forEach(button => button.setAttribute('aria-pressed', button.dataset.page === page));
   document.querySelectorAll('[data-language]').forEach(button => button.setAttribute('aria-pressed', button.dataset.language === language));
   $('language-note').textContent = language === 'es' ? 'Editando la versión en español. La versión inglesa se guarda por separado.' : 'Editing the English version. Spanish content is kept separately.';
-  $('preview').href = page === 'home' ? (language === 'es' ? '/' : '/index-en.html') : (language === 'es' ? '/sobre-mi.html' : '/sobre-mi-en.html');
+  $('preview').href = page === 'home' ? (language === 'es' ? '/' : '/index-en.html') : '/' + (page === 'contact' ? 'contacto' : 'sobre-mi') + (language === 'es' ? '' : '-en') + '.html';
 }
 document.addEventListener('click', event => {
   const button = event.target.closest('button'); if (!button) return;

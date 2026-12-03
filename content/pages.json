@@ -1,5 +1,5 @@
 {
-  "_rev": 6,
+  "_rev": 7,
   "home": {
     "es": {
       "heroTagline": "Fotografiando la vida · Diseñando interiores",
@@ -14,12 +14,12 @@
       "seriesAccent": "Bali",
       "selectedWork": "Obra seleccionada",
       "workCta": "Ver la obra",
-      "quote": "«No fotografío lo extraordinario, sino lo que solemos pasar por alto».",
+      "quote": "No fotografío lo extraordinario, sino lo que solemos pasar por alto.",
       "storyCta": "Mi historia",
       "thresholdTitle": "El otro lado",
       "contactLabel": "Contacto",
       "contactCta": "Escríbeme —",
-      "contactMeta": "Bali — Formentera · Respuesta en 24–48 h"
+      "contactMeta": "Bali — Formentera"
     },
     "en": {
       "heroTagline": "Photographing life · Designing interiors",
@@ -34,12 +34,12 @@
       "seriesAccent": "series",
       "selectedWork": "Selected work",
       "workCta": "View the work",
-      "quote": "“I don’t photograph the extraordinary, but what we may overlook.”",
+      "quote": "I don’t photograph the extraordinary, but what we tend to overlook.",
       "storyCta": "My story",
       "thresholdTitle": "El otro lado",
       "contactLabel": "Contact",
       "contactCta": "Write to me —",
-      "contactMeta": "Bali — Formentera · Reply within 24–48 h"
+      "contactMeta": "Bali — Formentera"
     }
   },
   "about": {
@@ -88,6 +88,20 @@
       "baseValue": "Bali / Formentera",
       "languagesLabel": "Languages",
       "languagesValue": "ES / CAT / EN"
+    }
+  },
+  "contact": {
+    "es": {
+      "heading": "Escríbeme.",
+      "privateSales": "Mis fotografías están disponibles para su adquisición privada, proyectos de interiorismo y exposiciones.",
+      "collaborations": "También colaboro con marcas que buscan transmitir su esencia a través de imágenes sensibles, evocadoras y auténticas.",
+      "invitation": "Cuéntame qué tienes en mente."
+    },
+    "en": {
+      "heading": "Write to me.",
+      "privateSales": "My photographs are available for private purchase, interior design projects and exhibitions.",
+      "collaborations": "I also collaborate with brands that want to express their identity through sensitive, evocative and authentic images.",
+      "invitation": "Tell me what you have in mind."
     }
   }
 }

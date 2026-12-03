@@ -10,7 +10,7 @@ const t = isEn ? {
   obraNotice:   obra => `Enquiry about artwork ${obra}`,
   obraMessage:  obra => `I would like to ask about the artwork ${obra}.`,
   required:     name => `${name} is required.`,
-  success:      'Your email app will open to send the message. I will reply within 24–48 hours.',
+  success:      'Your email app will open to send the message.',
   subject:      nombre => `Enquiry from ${nombre}`,
   body:         (nombre, email, mensaje) =>
     `Name: ${nombre}\nEmail: ${email}\n\n${mensaje}`,
@@ -18,7 +18,7 @@ const t = isEn ? {
   obraNotice:   obra => `Consulta sobre la obra ${obra}`,
   obraMessage:  obra => `Me gustaría consultar sobre la obra ${obra}.`,
   required:     name => `${name} es obligatorio.`,
-  success:      'Se abrirá tu aplicación de correo para enviar el mensaje. Te responderé en 24–48 horas.',
+  success:      'Se abrirá tu aplicación de correo para enviar el mensaje.',
   subject:      nombre => `Consulta de ${nombre}`,
   body:         (nombre, email, mensaje) =>
     `Nombre: ${nombre}\nEmail: ${email}\n\n${mensaje}`,
