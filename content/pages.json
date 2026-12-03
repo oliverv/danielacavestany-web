@@ -1,5 +1,5 @@
 {
-  "_rev": 12,
+  "_rev": 13,
   "home": {
     "es": {
       "heroTagline": "Fotografiando la vida · Diseñando interiores",
@@ -34,7 +34,7 @@
       "seriesAccent": "series",
       "selectedWork": "Selected work",
       "workCta": "View the work",
-      "quote": "I don’t photograph the extraordinary, but what we tend to overlook.",
+      "quote": "I don’t photograph the extraordinary, but what we may overlook.",
       "storyCta": "My story",
       "thresholdTitle": "El otro lado",
       "contactLabel": "Contact",
