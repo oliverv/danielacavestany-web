@@ -1,5 +1,5 @@
 {
-  "_rev": 13,
+  "_rev": 14,
   "home": {
     "es": {
       "heroTagline": "Fotografiando la vida · Diseñando interiores",
@@ -74,11 +74,11 @@
       "biographyLabel": "Biography",
       "biographyTitle": "My",
       "biographyAccent": "story",
-      "storyOne": "My story is shaped by a constant movement between East and West. Born in Barcelona—with a family lineage tied to the city through my great-great-uncle, the architect Enric Sagnier—I grew up surrounded by European architecture. Yet from childhood, I felt an undeniable pull toward Asia, where my mother was born in the Philippines and where my mixed roots began.",
-      "storyTwo": "I still remember stepping off the plane in Asia for the first time: that unmistakable scent of heat and humidity that immediately felt like home. It introduced me to a quieter, freer way of living and seeing—a sensibility that has stayed with me ever since.",
-      "storyThree": "After studying Art Direction and Photography at the London College for the Applied Arts and refining my eye at GrisArt, I began my career in graphic design before spending twenty years as an interior stylist. Those two decades taught me to read a room through its textures, proportions, and shifting light—a foundation that now guides my work as an interior designer.",
-      "storyFour": "Later in life, I moved to Bali with my children, hoping to give them that same sense of dual belonging and openness to the world. And in Formentera—an island my mother first introduced me to when I was young—I eventually built a home to raise them close to nature. That house became Casa Daniela Formentera, a deeply personal project where my philosophy of space and slow living took physical form.",
-      "storyFive": "Every place I have lived has shaped how I observe the world. Today, interiors and photography are two sides of the same practice for me: a quiet search for balance, honesty, and the beauty found in simple, lived-in things.",
+      "storyOne": "My story has been shaped by a lifelong connection between East and West. Born in Barcelona,\ninto a family with deep ties to the city through my great-great-uncle, the architect Enric Sagnier, I grew up surrounded by European architecture. Yet, from childhood, I felt an undeniable pull towards Asia, where my mother was born, in the Philippines, and where part of my heritage lies.",
+      "storyTwo": "I still remember stepping off the plane in Asia for the first time: that unmistakable scent of heat and humidity that immediately felt like home. There, I discovered a quieter, freer way of living and seeing the world — a sensibility that has stayed with me ever since.\n",
+      "storyThree": "After studying Art Direction and Photography at the London College for the Applied Arts and further developing my visual sensitivity at GrisArt, I began my career in graphic design before spending twenty years as an interior stylist. Those two decades taught me to understand spaces through their textures, proportions and changing light — a foundation that continues to guide my work as an interior designer.",
+      "storyFour": "Later in life, I moved to Bali with my children, hoping to share with them that same sense of\nbelonging to two cultures and openness to the world. In Formentera — an island my mother\nintroduced me to when I was young — I eventually built a home where my children could grow up close to nature. That home became Casa Daniela Formentera, a deeply personal project where my philosophy of space and slow living took shape.",
+      "storyFive": "Every place I have lived has shaped the way I see the world. Today, interior design and\nphotography are two sides of the same creative practice: a quiet search for balance, honesty and the beauty found in simple, lived-in things.",
       "manifestoLabel": "What makes me different",
       "manifestoText": "Through my images, I try to create a small refuge of stillness, beauty, and truth.",
       "trainingLabel": "Training",
