@@ -1,5 +1,5 @@
 {
-  "_rev": 9,
+  "_rev": 10,
   "home": {
     "es": {
       "heroTagline": "Fotografiando la vida · Diseñando interiores",
@@ -92,13 +92,13 @@
   },
   "contact": {
     "es": {
-      "heading": "Escríbeme....",
+      "heading": "Escríbeme....!",
       "privateSales": "Mis fotografías están disponibles para su adquisición privada, proyectos de interiorismo y exposiciones.",
       "collaborations": "También colaboro con marcas que buscan transmitir su esencia a través de imágenes sensibles, evocadoras y auténticas.",
       "invitation": "Cuéntame qué tienes en mente."
     },
     "en": {
-      "heading": "Write to me.",
+      "heading": "Write to me.!",
       "privateSales": "My photographs are available for private purchase, interior design projects and exhibitions.",
       "collaborations": "I also collaborate with brands that want to express their identity through sensitive, evocative and authentic images.",
       "invitation": "Tell me what you have in mind."
